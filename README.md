@@ -1,142 +1,178 @@
-# 🤖 DIO Agent
+# DIO Agent — Especialização em Análise de Vulnerabilidades
 
-> Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
+## 1. Sobre o projeto
 
-O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
+Este projeto consiste na especialização do DIO Agent para atuar como um assistente educacional voltado à análise de vulnerabilidades em aplicações, sistemas e infraestruturas.
 
-Você não precisa saber programar nem instalar nada complicado. Em **3 passos**, o seu mentor está pronto para usar.
+O objetivo é desenvolver um agente capaz de investigar cenários de segurança, identificar possíveis vulnerabilidades, avaliar riscos e orientar medidas de correção, considerando sempre a autorização, o contexto e os limites de atuação.
 
----
+O trabalho foi desenvolvido como parte do desafio prático do bootcamp **Santander Cibersegurança do Zero à Prática**, da Digital Innovation One (DIO).
 
-## ✨ Três palavras para começar
+## 2. Objetivos
 
-- 🧠 **Agente de IA:** um chatbot responde perguntas. Um *agente* vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
-- 🖥️ **Harness:** é o programa onde o agente roda. O agente é o mentor, e o harness é a sala onde vocês se encontram. O mesmo mentor atende em salas diferentes, por isso o DIO Agent funciona em vários harnesses.
-- 🧩 **Skill:** é uma habilidade do agente, descrita em um guia passo a passo. Você não precisa chamar a skill: o agente percebe o que você precisa e usa a certa sozinho.
+- Especializar o agente em fundamentos de segurança da informação.
+- Desenvolver uma Skill dedicada à análise de vulnerabilidades.
+- Incorporar conhecimentos sobre ameaças, riscos e boas práticas de segurança.
+- Avaliar vulnerabilidades em um laboratório local.
+- Demonstrar a identificação e correção de uma falha de SQL Injection.
+- Validar o comportamento investigativo do agente antes de recomendar ações.
 
-Esses e outros termos estão no [Glossário](docs/glossary.md).
+## 3. Estrutura do projeto
 
----
-
-## 🚀 Comece em 3 passos
-
-### 1️⃣ Instale um harness
-
-Recomendamos o **Google Antigravity**, que tem limites de uso generosos para quem está começando. Mas qualquer harness da lista funciona: escolha um e siga a instalação da documentação oficial dele.
-
-| Harness | Documentação oficial |
-|---------|----------------------|
-| Google Antigravity (recomendado) | https://antigravity.google/docs |
-| Claude Code | https://code.claude.com/docs |
-| Codex | https://developers.openai.com/codex |
-| OpenCode | https://opencode.ai/docs |
-| Hermes | https://hermes-agent.nousresearch.com/docs |
-
-### 2️⃣ Baixe o DIO Agent e abra no harness
-
-Baixe este repositório do jeito mais simples para você:
-
-- **Com Git:** no terminal, rode `git clone https://github.com/digitalinnovationone/dio-agent.git`
-- **Sem Git:** no topo desta página, clique no botão verde **Code**, depois em **Download ZIP**, e extraia a pasta.
-
-Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `dio-agent`; pelo .zip, `dio-agent-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu mentor de estudos da DIO.
-
-### 3️⃣ Converse
-
-Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [modelos de prompt](#-modelos-de-prompt) abaixo: quanto mais contexto você dá, melhor o agente ajuda.
-
----
-
-## 🧩 As skills do agente
-
-| Skill | Para que serve | Experimente pedir |
-|-------|----------------|-------------------|
-| [Plano de estudos](skills/study-plan/SKILL.md) | Organiza o que estudar, em que ordem e em quanto tempo | "Quero concluir este Bootcamp em 2 meses, me ajuda?" |
-| [Destravar desafio](skills/unblock-challenge/SKILL.md) | Conduz você até a solução de um desafio, sem dar a resposta pronta | "Travei nesse desafio, me ajuda?" |
-| [Explicar conceito](skills/explain-concept/SKILL.md) | Explica conceitos de forma simples, com analogias e exemplos | "Não entendi o que é uma API." |
-| [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
-| [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
-| [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
-
-A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
-
----
-
-## 📝 Modelos de prompt
-
-Copie, preencha o que está entre colchetes e envie. Não precisa de formato perfeito: o agente pede mais detalhes se precisar.
-
-**🗺️ Plano de estudos**
-
-```
-Quero montar um plano de estudos.
-- Meu objetivo: [ex: ser dev back-end, concluir um Bootcamp]
-- O que quero fazer na DIO: [link ou nome do Bootcamp, Formação, Aceleração ou Carreira]
-- O que já tenho: [um plano de ação ou de estudos, se tiver]
-- Meu nível hoje: [iniciante, intermediário, avançado]
-- Tempo disponível: [ex: 1 hora por dia, de segunda a sexta]
-```
-
-**🔓 Destravar desafio**
-
-```
-Estou travado em um Desafio de [Código, Projeto ou Criativo] da DIO.
-- O que o desafio pede: [cole o enunciado ou, no Desafio de Projeto, o link do repositório do desafio]
-- Onde eu travei: [explique o ponto da dificuldade]
-- Meu código ou repositório: [cole o código ou o link, se tiver]
-Me ajuda a destravar sem dar a resposta pronta.
-```
-
-**💡 Explicar conceito**
-
-```
-Me explica o conceito de [ex: API, laço de repetição, herança].
-- Meu nível: [nunca vi, já ouvi falar, quero aprofundar]
-```
-
-**🧭 Caminho AI Builder**
-
-```
-Quero escolher meu próximo passo na Carreira AI Builder.
-- O que quero construir com IA: [ex: um produto para o meu negócio, um software, agentes que automatizam processos, ainda não sei]
-- Minha experiência com programação: [nenhuma, o básico, trabalho com desenvolvimento]
-- Meu objetivo: [ex: mudar de carreira, tirar uma ideia do papel]
-```
-
----
-
-## 🔄 Mantenha o DIO Agent atualizado
-
-O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
-
----
-
-## 🗂️ Estrutura do repositório
-
-```
+```text
 dio-agent/
-├── README.md                Este guia
-├── AGENTS.md                Definição do agente (lida pelo harness)
-├── CLAUDE.md                Atalho para o Claude Code
 ├── agent/
-│   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
-├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
-└── docs/
-    ├── glossary.md          Glossário de termos
-    └── youcom-mcp.md        Como conectar a busca do You.com
+│   ├── knowledge/
+│   │   └── security-basics.md
+│   └── persona.md
+├── lab-sqli/
+│   └── app.py
+├── skills/
+│   └── vulnerability-analysis/
+│       ├── SKILL.md
+│       └── README.md
+├── Resultados do Projeto/
+│   ├── 01-analise-sqli.png
+│   ├── 01-analise-sqli.md
+│   ├── 02-validacao-correcao.png
+│   ├── 02-validacao-correcao.md
+│   ├── 03-levantamento-contexto.png
+│   └── 03-levantamento-contexto.md
+├── AGENTS.md
+├── README.md
+└── README-PROJETO.md
 ```
 
----
+## 4. Especialização do agente
 
-## 🤝 Contribua
+### 4.1 Skill: vulnerability-analysis
 
-Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um pull request.
+Foi desenvolvida uma Skill específica para orientar o agente na análise de vulnerabilidades.
 
----
+A Skill estabelece um fluxo de trabalho composto por:
 
-## 💬 Sobre este projeto
+1. Levantamento de contexto e autorização.
+2. Identificação de vulnerabilidades.
+3. Avaliação de impacto e probabilidade.
+4. Classificação de severidade.
+5. Recomendações de correção.
+6. Validação das medidas aplicadas.
 
-O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
+Também foram incorporadas referências técnicas utilizadas na área de segurança, como OWASP, MITRE ATT&CK, CWE, CVE e CVSS.
 
-Bons estudos, e vem com a gente. 🚀
+### 4.2 Base de conhecimento
+
+Foi criado o arquivo `agent/knowledge/security-basics.md`, contendo fundamentos de segurança da informação, incluindo:
+
+- Tríade CIA: confidencialidade, integridade e disponibilidade.
+- Vulnerabilidades, ameaças e riscos.
+- SQL Injection e Cross-Site Scripting.
+- Controle de acesso.
+- Configurações inseguras.
+- Boas práticas de proteção.
+
+### 4.3 Persona e integração
+
+A persona do agente foi atualizada para incorporar uma postura investigativa, técnica e didática.
+
+A Skill também foi registrada no `AGENTS.md`, permitindo que o harness compatível com esse padrão identifique quando utilizar a especialização desenvolvida.
+
+## 5. Laboratório prático — SQL Injection
+
+Foi desenvolvido um laboratório local utilizando Python e SQLite, com dados fictícios e sem necessidade de exposição à internet.
+
+Arquivo principal: `lab-sqli/app.py`.
+
+### 5.1 Identificação da vulnerabilidade
+
+Inicialmente, a aplicação realizava consultas SQL por concatenação direta dos dados fornecidos pelo usuário.
+
+Essa implementação permitia alterar a lógica da consulta e contornar o mecanismo de autenticação por meio de uma entrada maliciosa.
+
+### 5.2 Demonstração
+
+Foi utilizado um cenário controlado para demonstrar o comportamento da vulnerabilidade de SQL Injection.
+
+O teste permitiu observar como uma entrada especialmente construída poderia modificar a consulta SQL e possibilitar um bypass de autenticação.
+
+### 5.3 Correção aplicada
+
+A consulta vulnerável foi substituída por uma consulta parametrizada, utilizando placeholders `?` e parâmetros separados da instrução SQL.
+
+Essa alteração impede que os dados fornecidos pelo usuário sejam interpretados como parte da estrutura do comando SQL.
+
+### 5.4 Validação
+
+Após a correção, foram realizados os seguintes testes:
+
+- **Entrada maliciosa:** o acesso indevido deixou de ocorrer.
+- **Credenciais legítimas:** o login continuou funcionando.
+- **Reanálise pelo DIO Agent:** identificação da correção aplicada e dos riscos residuais.
+
+**Resultado:** a SQL Injection demonstrada no laboratório foi mitigada por meio da parametrização da consulta.
+
+## 6. Avaliação dos riscos residuais
+
+A correção da SQL Injection não significa que a aplicação esteja completamente segura.
+
+Durante a reanálise, foram identificados outros pontos que merecem atenção:
+
+- Senhas armazenadas em texto puro.
+- Credenciais fictícias definidas diretamente no código.
+- Ausência de limitação de tentativas de autenticação.
+- Necessidade de tratamento adequado de exceções.
+
+Esses pontos foram mantidos como oportunidades de melhoria e aprendizado.
+
+A aplicação é exclusivamente didática e não deve ser utilizada em produção.
+
+## 7. Testes de comportamento do agente
+
+Além do laboratório prático, foram realizados testes para avaliar a capacidade investigativa do DIO Agent.
+
+O agente recebeu um cenário hipotético envolvendo um servidor Ubuntu que poderia estar exposto à internet.
+
+A orientação foi realizar o levantamento de contexto antes de recomendar qualquer comando, ferramenta ou procedimento.
+
+O agente realizou perguntas relacionadas a:
+
+- Autorização e escopo.
+- Infraestrutura e hospedagem.
+- Serviços expostos.
+- Finalidade do servidor.
+- Possíveis sinais de comprometimento.
+- Backups e restrições operacionais.
+
+O resultado demonstrou uma abordagem investigativa e responsável, priorizando o entendimento do ambiente antes de propor qualquer ação técnica.
+
+## 8. Evidências e resultados
+
+Os registros das atividades estão disponíveis na pasta `Resultados do Projeto`.
+
+| Evidência | Descrição |
+|---|---|
+| 01 | Análise inicial da SQL Injection |
+| 02 | Validação da correção e análise dos riscos residuais |
+| 03 | Levantamento de contexto de um servidor Ubuntu |
+
+Cada etapa possui uma captura de tela (`.png`) e um registro textual (`.md`), permitindo consultar tanto a interação com o agente quanto o conteúdo completo das análises.
+
+## 9. Referências técnicas
+
+- [OWASP Top 10:2025 — A05 Injection](https://top10.owasp.org/2025/pt-BR/A05_2025-Injection/)
+- [OWASP SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
+- [OWASP Top 10:2025 — A07 Authentication Failures](https://top10.owasp.org/2025/pt-BR/A07_2025-Authentication_Failures/)
+- [MITRE ATT&CK](https://attack.mitre.org/)
+- [Common Weakness Enumeration (CWE)](https://cwe.mitre.org/)
+- [Common Vulnerabilities and Exposures (CVE)](https://www.cve.org/)
+- [Common Vulnerability Scoring System (CVSS)](https://www.first.org/cvss/)
+
+## 10. Considerações finais
+
+O desenvolvimento deste projeto permitiu aplicar conceitos de segurança da informação na especialização de um agente de IA, integrando conhecimento técnico, análise de vulnerabilidades e experimentação prática.
+
+O laboratório demonstrou como uma falha de SQL Injection pode comprometer um mecanismo de autenticação e como consultas parametrizadas ajudam a prevenir esse tipo de vulnerabilidade.
+
+O projeto também reforça a importância de compreender o ambiente, validar a autorização e avaliar os riscos antes de iniciar qualquer procedimento de segurança.
+
+**Projeto desenvolvido para fins educacionais no bootcamp Santander Cibersegurança do Zero à Prática — DIO.**
